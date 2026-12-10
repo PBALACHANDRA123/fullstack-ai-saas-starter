@@ -1,0 +1,21 @@
+{
+  "tenants": {
+    "sandbox": 100
+  },
+  "requests": [
+    {
+      "id": "preview-1",
+      "tenant": "sandbox",
+      "input_tokens": 20,
+      "output_tokens": 30
+    },
+    {
+      "id": "preview-2",
+      "tenant": "sandbox",
+      "input_tokens": 60,
+      "output_tokens": 10
+    }
+  ],
+  "input_rate": 2,
+  "output_rate": 5
+}
